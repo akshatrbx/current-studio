@@ -77,7 +77,7 @@
       game: 'Soccer: Zero',
       category: 'soccer-zero',
       date: '2026-05-02',
-      excerpt: 'Officially released May 2, 2026 by Current. in collaboration with Blackstar — 94.9% rating and fast-paced 5v5 pitch play.',
+      excerpt: 'Officially released May 2, 2026 by Current. — 94.9% rating and fast-paced 5v5 pitch play.',
       thumbnail: 'assets/soccer-zero-official.png',
       url: 'https://www.roblox.com/games/75462869229229/Soccer-Zero',
       badge: 'Live',
@@ -109,6 +109,9 @@
     }
     if (lower.includes('soccer') || lower.includes('football') || lower.includes('sz')) {
       return { game: 'Soccer: Zero', category: 'soccer-zero', badge: 'Video' };
+    }
+    if (lower.includes('tennis') || lower.includes('tz')) {
+      return { game: 'Tennis: Zero', category: 'tennis-zero', badge: 'Video' };
     }
     if (
       lower.includes('bizarre') ||
