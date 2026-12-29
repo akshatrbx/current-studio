@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Games — Current.</title>
+  <meta name="description" content="Explore Basketball: Zero (1.2B+ visits), Soccer: Zero, A Bizarre Run, Dungeon Lootr, QUICKDRAW!, and upcoming Current. experiences on Roblox.">
+  <meta name="theme-color" content="#050608">
+  <link rel="icon" type="image/png" href="assets/current-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="page-shell">
+    <!-- Sticky Glassmorphism Navigation -->
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand-mark" aria-label="Current. Home">
+          <img src="assets/current-logo.png" alt="Current." class="brand-logo-img">
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="games.html" class="is-active" aria-current="page">Games</a>
+          <a href="team.html">Team</a>
+          <a href="updates.html">Updates</a>
+          <a href="community.html">Community</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="https://discord.gg/current" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm btn-magnetic btn-desktop" data-magnet="0.18">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+            Join Discord
+          </a>
+          <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav id="mobile-nav" class="mobile-drawer" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="games.html" class="is-active">Games</a>
+      <a href="team.html">Team</a>
+      <a href="updates.html">Updates</a>
+      <a href="community.html">Community</a>
+      <a href="https://discord.gg/current" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top:8px;">Join Discord</a>
+    </nav>
+
+    <main id="main-content">
+      <!-- Page Hero -->
+      <section class="page-hero">
+        <div class="hero-bg" aria-hidden="true">
+          <div class="hero-mesh"></div>
+          <div class="hero-grid"></div>
+        </div>
+        <div class="container hero-content">
+          <span class="eyebrow hero-fade" style="--delay:0.04s;">Current Studios · Our Work</span>
+          <h1 class="hero-title">
+            <span class="hero-line"><span style="--delay:0.08s;">Built to <span class="text-gradient">Compete.</span></span></span>
+          </h1>
+          <p class="hero-lead hero-fade" style="--delay:0.22s;">
+            Live Roblox experiences operated every day by Current Studios — built for players, global communities, and native brand partnerships.
+          </p>
+        </div>
+      </section>
+
+      <!-- Games Filter & Grid -->
+      <section class="section-tight" aria-label="Studio Games">
+        <div class="container">
+          <div class="filter-bar reveal" role="group" aria-label="Filter games">
+            <button type="button" class="filter-pill is-active" data-game-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-pill" data-game-filter="sports" aria-pressed="false">Sports</button>
+            <button type="button" class="filter-pill" data-game-filter="action" aria-pressed="false">Action &amp; RPG</button>
+            <button type="button" class="filter-pill" data-game-filter="live" aria-pressed="false">Live</button>
+            <button type="button" class="filter-pill" data-game-filter="upcoming" aria-pressed="false">Upcoming</button>
+          </div>
+
+          <div class="games-grid-page">
+            <!-- 1. Basketball: Zero -->
+            <article class="spotlight-card game-card reveal" data-game-tags="sports live" style="--stagger:0ms;">
+              <div class="game-media">
+                <img src="assets/basketball-zero-official.png" alt="Basketball: Zero official Roblox game artwork">
+                <div class="game-badges">
+                  <span class="pill pill-live"><span class="pulse-dot"></span>Live</span>
+                  <span class="pill pill-gold">RIA25 Best Sports</span>
+                </div>
+              </div>
+              <div class="game-body">
+                <div class="game-tags">
+                  <span class="tag">Sports</span>
+                  <span class="tag">Flagship</span>
+                  <span class="tag">#1 Basketball</span>
+                </div>
+                <h2 class="game-title">Basketball: Zero</h2>
+                <p class="game-desc">
+                  The #1 Basketball experience on Roblox and winner of the <strong>2025 Roblox Innovation Award for Best Sports Experience</strong>. Built for high-engagement competitive play with 1.1M peak concurrent players and a 1M+ Discord community.
+                </p>
+                <div class="game-meta">
+                  <span>Visits <strong>1.2B+</strong></span>
+                  <span>Peak CCU <strong>1.1M</strong></span>
+                  <span>Discord <strong>1M+</strong></span>
+                </div>
+                <div class="game-actions">
+                  <a href="https://www.roblox.com/games/130739873848552/Basketball-Zero" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-magnetic">
+                    Play on Roblox
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                  <a href="updates.html" class="btn btn-ghost">Update Log</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. Soccer: Zero -->
+            <article class="spotlight-card spotlight-emerald game-card reveal" data-game-tags="sports live" style="--stagger:70ms;">
+              <div class="game-media">
+                <img src="assets/soccer-zero-official.png" alt="Soccer: Zero official Roblox game artwork">
+                <div class="game-badges">
+                  <span class="pill pill-live"><span class="pulse-dot"></span>Live / Featured</span>
+                  <span class="pill pill-emerald">× Blackstar</span>
+                </div>
+              </div>
+              <div class="game-body">
+                <div class="game-tags">
+                  <span class="tag">Sports</span>
+                  <span class="tag">Collaboration</span>
+                  <span class="tag">Multiplayer</span>
+                </div>
+                <h2 class="game-title">Soccer: Zero</h2>
+                <p class="game-desc">
+                  Created in collaboration with <strong>Blackstar</strong>. Soccer: Zero pushes competitive pitch play forward with crisp ball control, explosive shots, dramatic goal moments, and night-stadium atmosphere built for team rivalries.
+                </p>
+                <div class="game-meta">
+                  <span>Partner <strong>Blackstar</strong></span>
+                  <span>Genre <strong>Competitive Soccer</strong></span>
+                </div>
+                <div class="game-actions">
+                  <a href="https://www.roblox.com/games/75462869229229/Soccer-Zero" target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-magnetic">
+                    Play on Roblox
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                  <a href="https://www.youtube.com/@Chrollomedias" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Watch Trailer</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. A Bizarre Run -->
+            <article class="spotlight-card game-card reveal" data-game-tags="action live" style="--stagger:140ms;">
+              <div class="game-media">
+                <img src="assets/a-bizarre-run-official.png" alt="A Bizarre Run official Roblox game artwork">
+                <div class="game-badges">
+                  <span class="pill pill-live"><span class="pulse-dot"></span>Live</span>
+                  <span class="pill pill-gold">97.5% Rating</span>
+                </div>
+              </div>
+              <div class="game-body">
+                <div class="game-tags">
+                  <span class="tag">Action</span>
+                  <span class="tag">Adventure</span>
+                  <span class="tag">Featured</span>
+                </div>
+                <h2 class="game-title">A Bizarre Run</h2>
+                <p class="game-desc">
+                  Enter a relentless race across the American frontier, master the power of Spin, and discover how far you are willing to go to reach the finish line.
+                </p>
+                <div class="game-meta">
+                  <span>Visits <strong>35.9M+</strong></span>
+                  <span>Rating <strong>97.5%</strong></span>
+                  <span>Discord <strong>200K+</strong></span>
+                </div>
+                <div class="game-actions">
+                  <a href="https://www.roblox.com/games/108055619068945/A-Bizarre-Run" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-magnetic">
+                    Play on Roblox
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                  <a href="https://discord.gg/abizarrerun" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Discord</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. Dungeon Lootr -->
+            <article class="spotlight-card game-card reveal" data-game-tags="action live" style="--stagger:210ms;">
+              <div class="game-media">
+                <img src="assets/dungeon-lootr-official.png" alt="Dungeon Lootr official Roblox game artwork">
+                <div class="game-badges">
+                  <span class="pill pill-live"><span class="pulse-dot"></span>Live</span>
+                  <span class="pill pill-cyan">30+ Classes</span>
+                </div>
+              </div>
+              <div class="game-body">
+                <div class="game-tags">
+                  <span class="tag">Action</span>
+                  <span class="tag">RPG</span>
+                  <span class="tag">Extraction</span>
+                </div>
+                <h2 class="game-title">Dungeon Lootr</h2>
+                <p class="game-desc">
+                  Plunge into randomly generated dungeons, master over 30+ unique classes, fight your way to the boss, and extract with your loot intact.
+                </p>
+                <div class="game-meta">
+                  <span>Visits <strong>33.3M+</strong></span>
+                  <span>Classes <strong>30+ Unique</strong></span>
+                </div>
+                <div class="game-actions">
+                  <a href="https://www.roblox.com/games/106484206883664/Dungeon-Lootr" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-magnetic">
+                    Play on Roblox
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. QUICKDRAW! -->
+            <article class="spotlight-card spotlight-gold game-card reveal" data-game-tags="action live" style="--stagger:280ms;">
+              <div class="game-media">
+                <img src="assets/quickdraw-official.png" alt="QUICKDRAW! official Roblox game artwork">
+                <div class="game-badges">
+                  <span class="pill pill-live"><span class="pulse-dot"></span>Live</span>
+                  <span class="pill pill-gold">Frontier PvP</span>
+                </div>
+              </div>
+              <div class="game-body">
+                <div class="game-tags">
+                  <span class="tag">Action</span>
+                  <span class="tag">Shooter</span>
+                  <span class="tag">High-Stakes</span>
+                </div>
+                <h2 class="game-title">QUICKDRAW!</h2>
+                <p class="game-desc">
+                  Step into the frontier with fast-paced gunplay, precision mechanics, and a high-stakes showdown experience players won’t want to miss.
+                </p>
+                <div class="game-meta">
+                  <span>Visits <strong>473.6K+</strong></span>
+                  <span>Discord <strong>19K+</strong></span>
+                </div>
+                <div class="game-actions">
+                  <a href="https://www.roblox.com/games/102836264032435/QUICKDRAW" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-magnetic">
+                    Play on Roblox
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 6. Upcoming Studio Release (SNIPE & Unannounced) -->
+            <article class="spotlight-card game-card teaser-shimmer reveal" data-game-tags="upcoming" style="--stagger:350ms;">
+              <div class="game-media">
+                <img src="assets/upcoming-teaser.jpg" alt="Upcoming unannounced Current. studio title monolithic portal teaser">
+                <div class="game-badges">
+                  <span class="pill pill-cyan">Upcoming</span>
+                  <span class="pill">In Production</span>
+                </div>
+                <div class="teaser-lock-badge" aria-hidden="true">
+                  <span>SNIPE &amp; More Soon</span>
+                </div>
+              </div>
+              <div class="game-body">
+                <div class="game-tags">
+                  <span class="tag">Upcoming</span>
+                  <span class="tag">SNIPE</span>
+                  <span class="tag">New Releases</span>
+                </div>
+                <h2 class="game-title">Upcoming Studio Releases</h2>
+                <p class="game-desc">
+                  Our next flagship titles — including <strong>SNIPE</strong> produced by Jofu and unannounced projects — are actively in production inside Current Studios. Early playtests drop first on Discord and @Chrollomedias.
+                </p>
+                <div class="game-meta">
+                  <span>Status <strong>Active Production</strong></span>
+                  <span>First Look <strong>Discord &amp; YouTube</strong></span>
+                </div>
+                <div class="game-actions">
+                  <a href="https://discord.gg/current" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-magnetic">
+                    Join Playtest Alerts
+                  </a>
+                  <a href="updates.html" class="btn btn-ghost">Watch Sneaks</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Operator Advantage Strip -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow">The Operator Advantage</span>
+              <h2 class="section-title">Human-Authored <span class="text-gradient">Production.</span></h2>
+              <p class="section-subtitle">Built by people who operate Roblox games every day — native brand integrations, virtual goods, branded quests, and live events built around real core gameplay loops.</p>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <article class="spotlight-card stat-card reveal" style="--stagger:0ms;">
+              <div class="card-inner">
+                <div class="stat-label" style="color:var(--cyan);font-family:var(--font-mono);font-size:0.78rem;text-transform:uppercase;letter-spacing:0.1em;">01 · Native by Design</div>
+                <h3 style="font-size:1.3rem;color:#fff;margin-top:4px;">Built Around Core Loops</h3>
+                <div class="stat-detail">Experiences and integrations shaped around player behavior — never pasted on top of gameplay.</div>
+              </div>
+            </article>
+            <article class="spotlight-card stat-card reveal" style="--stagger:90ms;">
+              <div class="card-inner">
+                <div class="stat-label" style="color:var(--emerald);font-family:var(--font-mono);font-size:0.78rem;text-transform:uppercase;letter-spacing:0.1em;">02 · Audience Built In</div>
+                <h3 style="font-size:1.3rem;color:#fff;margin-top:4px;">Instant Massive Scale</h3>
+                <div class="stat-detail">Activate inside established Current titles reaching 40M+ monthly active players worldwide.</div>
+              </div>
+            </article>
+            <article class="spotlight-card spotlight-gold stat-card reveal" style="--stagger:180ms;">
+              <div class="card-inner">
+                <div class="stat-label" style="color:var(--gold);font-family:var(--font-mono);font-size:0.78rem;text-transform:uppercase;letter-spacing:0.1em;">03 · Built to Launch</div>
+                <h3 style="font-size:1.3rem;color:#fff;margin-top:4px;">End-to-End Live Ops</h3>
+                <div class="stat-detail">From concept and approvals through launch, live operations, and measurable engagement.</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <a href="index.html" class="brand-mark" aria-label="Current. Home">
+              <img src="assets/current-logo.png" alt="Current." class="brand-logo-img">
+            </a>
+            <p class="footer-tagline">Current Studios — flagship Roblox game development studio owned by Chrollo_Blox. Native brand integrations, sports worlds, and live experiences at playcurrent.com.</p>
+            <div class="social-row">
+              <a href="https://discord.gg/current" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Current. on Discord">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+              </a>
+              <a href="https://www.roblox.com/communities/34852864" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Current. Roblox Community">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.164 0 .16 18.928 18.836 24 23.84 5.072 5.164 0zm8.747 14.326-4.237-1.135 1.135-4.237 4.237 1.135-1.135 4.237z"/></svg>
+              </a>
+              <a href="https://www.youtube.com/@Chrollomedias" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Chrollomedias on YouTube">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+              <a href="https://x.com/currentgamesrbx" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Current. on X">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Navigation</h4>
+            <ul class="footer-nav">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="games.html">Games</a></li>
+              <li><a href="team.html">Team &amp; Leadership</a></li>
+              <li><a href="updates.html">Updates &amp; YouTube</a></li>
+              <li><a href="community.html">Community</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Official Channels</h4>
+            <ul class="footer-nav">
+              <li><a href="https://discord.gg/current" target="_blank" rel="noopener noreferrer">Discord Server</a></li>
+              <li><a href="https://www.roblox.com/communities/34852864" target="_blank" rel="noopener noreferrer">Roblox Community</a></li>
+              <li><a href="https://www.youtube.com/@Chrollomedias" target="_blank" rel="noopener noreferrer">@Chrollomedias YouTube</a></li>
+              <li><a href="https://x.com/currentgamesrbx" target="_blank" rel="noopener noreferrer">@currentgamesrbx on X</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; <span data-current-year>2026</span> Current. (playcurrent.com). All rights reserved.</span>
+          <span>Owned by Chrollo_Blox · Built for the Roblox Community</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

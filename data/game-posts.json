@@ -1,0 +1,77 @@
+{
+  "channel": {
+    "name": "Chrollo",
+    "handle": "@Chrollomedias",
+    "channelId": "UCSMBwel-I0fTXPd_5uZ84lw",
+    "channelUrl": "https://www.youtube.com/@Chrollomedias",
+    "rssUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSMBwel-I0fTXPd_5uZ84lw"
+  },
+  "posts": [
+    {
+      "id": "sz-announcement-trailer",
+      "title": "NEW CHAPTER | Soccer: Zero Announcement Trailer",
+      "game": "Soccer: Zero",
+      "category": "soccer-zero",
+      "date": "2025-11-18",
+      "excerpt": "First official look at Soccer: Zero — Current.'s upcoming anime-inspired pitch experience crafted in collaboration with Blackstar.",
+      "thumbnail": "assets/soccer-zero-official.png",
+      "url": "https://www.youtube.com/@Chrollomedias/videos",
+      "badge": "Trailer"
+    },
+    {
+      "id": "bz-innovation-award",
+      "title": "Basketball: Zero — 2025 Best Sports Experience Milestone",
+      "game": "Basketball: Zero",
+      "category": "basketball-zero",
+      "date": "2025-09-12",
+      "excerpt": "Thank you to our 40M+ monthly players and 16.7M+ community members for helping Basketball: Zero take home Best Sports Experience at the 2025 Roblox Innovation Awards.",
+      "thumbnail": "assets/basketball-zero-official.png",
+      "url": "https://www.youtube.com/@Chrollomedias/videos",
+      "badge": "Award Winner"
+    },
+    {
+      "id": "sz-public-playtest",
+      "title": "Soccer: Zero SHOWCASE — Public Playtest & Mechanics",
+      "game": "Soccer: Zero",
+      "category": "soccer-zero",
+      "date": "2025-10-29",
+      "excerpt": "Deep dive into dribbling responsiveness, shooting physics, stadium lighting, and competitive match flow ahead of release.",
+      "thumbnail": "assets/soccer-zero-current.png",
+      "url": "https://www.youtube.com/@Chrollomedias/videos",
+      "badge": "Showcase"
+    },
+    {
+      "id": "current-studio-roadmap",
+      "title": "What's Next for Current. — Studio Roadmap & Unannounced Project",
+      "game": "Announcements",
+      "category": "announcements",
+      "date": "2025-10-04",
+      "excerpt": "Behind the scenes on how Current. is scaling engineering, VFX, and cross-platform UI polish across live games and upcoming releases.",
+      "thumbnail": "assets/upcoming-teaser.jpg",
+      "url": "https://www.youtube.com/@Chrollomedias/videos",
+      "badge": "Announcement"
+    },
+    {
+      "id": "bz-dev-showcase",
+      "title": "Basketball: Zero — Major Styles, Balance & Court Update",
+      "game": "Basketball: Zero",
+      "category": "basketball-zero",
+      "date": "2025-08-22",
+      "excerpt": "Showcasing fresh court animations, style rebalances, VFX polish, and community-requested competitive tuning live now on Roblox.",
+      "thumbnail": "assets/basketball-zero-alt.png",
+      "url": "https://www.youtube.com/@Chrollomedias/videos",
+      "badge": "Update"
+    },
+    {
+      "id": "sz-dev-qna",
+      "title": "Soccer: Zero Dev Q&A — Collaboration with Blackstar",
+      "game": "Announcements",
+      "category": "announcements",
+      "date": "2025-07-30",
+      "excerpt": "Answering top community questions from Discord about launch timing, team collaboration, server regions, and competitive modes.",
+      "thumbnail": "assets/soccer-zero-rivals.png",
+      "url": "https://www.youtube.com/@Chrollomedias/videos",
+      "badge": "Devlog"
+    }
+  ]
+}
