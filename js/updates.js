@@ -28,7 +28,7 @@
       badge: 'Trailer',
     },
     {
-      id: 'bz-innovation-award',
+      id: 'bbz-innovation-award',
       title: 'Basketball: Zero — 2025 Best Sports Experience Milestone',
       game: 'Basketball: Zero',
       category: 'basketball-zero',
@@ -61,7 +61,7 @@
       badge: 'Announcement',
     },
     {
-      id: 'bz-dev-showcase',
+      id: 'bbz-dev-showcase',
       title: 'Basketball: Zero — Major Styles, Balance & Court Update',
       game: 'Basketball: Zero',
       category: 'basketball-zero',
@@ -104,7 +104,7 @@
 
   const classifyVideo = (title) => {
     const lower = String(title || '').toLowerCase();
-    if (lower.includes('basketball') || lower.includes('bball') || lower.includes('bz')) {
+    if (lower.includes('basketball') || lower.includes('bball') || lower.includes('bbz')) {
       return { game: 'Basketball: Zero', category: 'basketball-zero', badge: 'Video' };
     }
     if (lower.includes('soccer') || lower.includes('football') || lower.includes('sz')) {
