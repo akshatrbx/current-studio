@@ -11,8 +11,53 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <script>
+    (function () {
+      try {
+        var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+        var isReload = nav && nav.type === 'reload';
+        var force = new URLSearchParams(location.search).get('intro') === '1';
+        var seen = sessionStorage.getItem('current_intro_seen') === '1';
+        var sameOrigin = document.referrer && new URL(document.referrer).origin === location.origin;
+        if (force || isReload || !seen || !sameOrigin) {
+          document.documentElement.setAttribute('data-intro', 'playing');
+        }
+      } catch (e) {
+        document.documentElement.setAttribute('data-intro', 'playing');
+      }
+    })();
+  </script>
 </head>
 <body>
+  <!-- Luxury Cinematic Brand Intro Overlay -->
+  <div id="current-intro" class="current-intro" role="dialog" aria-modal="true" aria-label="Welcome to Current.">
+    <canvas id="intro-canvas" aria-hidden="true"></canvas>
+
+    <button type="button" class="intro-skip" data-intro-skip aria-label="Skip intro">
+      Skip Intro
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+    </button>
+
+    <div class="intro-stage">
+      <div class="intro-logo-wrap" data-beat="logo">
+        <img src="assets/current-logo.png" alt="Current." class="intro-logo-img">
+      </div>
+
+      <p class="intro-quote">
+        <span class="intro-line intro-line-primary" data-beat="line1">We don't just make games;</span>
+        <span class="intro-line intro-line-secondary" data-beat="line2">we create <strong>emotions</strong> and build the <strong>very best.</strong></span>
+      </p>
+
+      <div class="intro-divider" data-beat="divider" aria-hidden="true"></div>
+
+      <div class="intro-welcome" data-beat="welcome">Welcome to Current.</div>
+    </div>
+
+    <div class="intro-progress-track" aria-hidden="true">
+      <div class="intro-progress-bar" data-intro-progress></div>
+    </div>
+  </div>
+
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <div class="page-shell">
@@ -408,12 +453,16 @@
 
         <div class="footer-bottom">
           <span>&copy; <span data-current-year>2026</span> Current. (playcurrent.com). All rights reserved.</span>
-          <span>Owned by Chrollo_Blox · Built for the Roblox Community</span>
+          <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px;">
+            <button type="button" class="footer-replay-btn" data-replay-intro>Replay Intro</button>
+            <span>Owned by Chrollo_Blox · Built for the Roblox Community</span>
+          </div>
         </div>
       </div>
     </footer>
   </div>
 
+  <script src="js/intro.js" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/updates.js" defer></script>
 </body>
