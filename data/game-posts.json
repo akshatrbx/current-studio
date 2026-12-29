@@ -8,70 +8,70 @@
   },
   "posts": [
     {
-      "id": "sz-announcement-trailer",
-      "title": "NEW CHAPTER | Soccer: Zero Announcement Trailer",
-      "game": "Soccer: Zero",
-      "category": "soccer-zero",
-      "date": "2025-11-18",
-      "excerpt": "First official look at Soccer: Zero — Current.'s upcoming anime-inspired pitch experience crafted in collaboration with Blackstar.",
-      "thumbnail": "assets/soccer-zero-official.png",
-      "url": "https://www.youtube.com/@Chrollomedias/videos",
-      "badge": "Trailer"
+      "id": "abr-tusk-act-4",
+      "title": "TUSK ACT 4 IS FINALLY IN A BIZARRE RUN!",
+      "game": "A Bizarre Run",
+      "category": "a-bizarre-run",
+      "date": "2026-12-25",
+      "excerpt": "Official showcase from @Chrollomedias covering Tusk Act 4’s arrival inside A Bizarre Run on Roblox.",
+      "thumbnail": "https://i.ytimg.com/vi/7IINZdS3uZ8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=7IINZdS3uZ8",
+      "badge": "Update"
+    },
+    {
+      "id": "yt-just-make-games",
+      "title": "Just make games #roblox #robloxdev",
+      "game": "Announcements",
+      "category": "announcements",
+      "date": "2026-12-28",
+      "excerpt": "Latest YouTube Short from Chrollo (@Chrollomedias) on building hit games with Current.",
+      "thumbnail": "https://i.ytimg.com/vi/ywpeD3jYYBw/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/ywpeD3jYYBw",
+      "badge": "Short"
+    },
+    {
+      "id": "abr-part-5-update",
+      "title": "A Bizarre Run | PART 5 UPDATE! (KING CRIMSON + GOLD EXPERIENCE)",
+      "game": "A Bizarre Run",
+      "category": "a-bizarre-run",
+      "date": "2026-12-11",
+      "excerpt": "Major Part 5 content update bringing King Crimson and Gold Experience into A Bizarre Run.",
+      "thumbnail": "https://i.ytimg.com/vi/wUh6Pw9QdWo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=wUh6Pw9QdWo",
+      "badge": "Major Update"
+    },
+    {
+      "id": "abr-vampire-hamon",
+      "title": "A BIZARRE RUN | VAMPIRE + HAMON UPDATE! (SBR Game)",
+      "game": "A Bizarre Run",
+      "category": "a-bizarre-run",
+      "date": "2026-12-02",
+      "excerpt": "Vampire and Hamon mechanics join A Bizarre Run (96.9M+ visits, 97.2% rating on Roblox).",
+      "thumbnail": "https://i.ytimg.com/vi/S8tENyEzWAw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=S8tENyEzWAw",
+      "badge": "Update"
     },
     {
       "id": "bbz-innovation-award",
-      "title": "Basketball: Zero — 2025 Best Sports Experience Milestone",
+      "title": "Basketball: Zero — RIA25 Best Sports Experience (1.19B+ Visits)",
       "game": "Basketball: Zero",
       "category": "basketball-zero",
-      "date": "2025-09-12",
-      "excerpt": "Thank you to our 40M+ monthly players and 16.7M+ community members for helping Basketball: Zero take home Best Sports Experience at the 2025 Roblox Innovation Awards.",
+      "date": "2026-09-12",
+      "excerpt": "Celebrating 1.19B+ total visits, 98.3% rating, and Best Sports Experience at the 2025 Roblox Innovation Awards.",
       "thumbnail": "assets/basketball-zero-official.png",
       "url": "https://www.youtube.com/@Chrollomedias/videos",
       "badge": "Award Winner"
     },
     {
-      "id": "sz-public-playtest",
-      "title": "Soccer: Zero SHOWCASE — Public Playtest & Mechanics",
+      "id": "sz-live-release",
+      "title": "Soccer: Zero — Live on Roblox (31.1M+ Visits)",
       "game": "Soccer: Zero",
       "category": "soccer-zero",
-      "date": "2025-10-29",
-      "excerpt": "Deep dive into dribbling responsiveness, shooting physics, stadium lighting, and competitive match flow ahead of release.",
-      "thumbnail": "assets/soccer-zero-current.png",
-      "url": "https://www.youtube.com/@Chrollomedias/videos",
-      "badge": "Showcase"
-    },
-    {
-      "id": "current-studio-roadmap",
-      "title": "What's Next for Current. — Studio Roadmap & Unannounced Project",
-      "game": "Announcements",
-      "category": "announcements",
-      "date": "2025-10-04",
-      "excerpt": "Behind the scenes on how Current. is scaling engineering, VFX, and cross-platform UI polish across live games and upcoming releases.",
-      "thumbnail": "assets/upcoming-teaser.jpg",
-      "url": "https://www.youtube.com/@Chrollomedias/videos",
-      "badge": "Announcement"
-    },
-    {
-      "id": "bbz-dev-showcase",
-      "title": "Basketball: Zero — Major Styles, Balance & Court Update",
-      "game": "Basketball: Zero",
-      "category": "basketball-zero",
-      "date": "2025-08-22",
-      "excerpt": "Showcasing fresh court animations, style rebalances, VFX polish, and community-requested competitive tuning live now on Roblox.",
-      "thumbnail": "assets/basketball-zero-alt.png",
-      "url": "https://www.youtube.com/@Chrollomedias/videos",
-      "badge": "Update"
-    },
-    {
-      "id": "sz-dev-qna",
-      "title": "Soccer: Zero Dev Q&A — Collaboration with Blackstar",
-      "game": "Announcements",
-      "category": "announcements",
-      "date": "2025-07-30",
-      "excerpt": "Answering top community questions from Discord about launch timing, team collaboration, server regions, and competitive modes.",
-      "thumbnail": "assets/soccer-zero-rivals.png",
-      "url": "https://www.youtube.com/@Chrollomedias/videos",
-      "badge": "Devlog"
+      "date": "2026-05-02",
+      "excerpt": "Officially released May 2, 2026 by Current. in collaboration with Blackstar — 94.9% rating and fast-paced 5v5 pitch play.",
+      "thumbnail": "assets/soccer-zero-official.png",
+      "url": "https://www.roblox.com/games/75462869229229/Soccer-Zero",
+      "badge": "Live"
     }
   ]
 }
