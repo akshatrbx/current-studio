@@ -2228,6 +2228,16 @@ h1, h2, h3, h4 {
   color: var(--text-muted);
 }
 
+.footer-disclaimer {
+  margin: 14px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+
 /* Responsive Breakpoints
    ========================================================================== */
 @media (max-width: 1080px) {
